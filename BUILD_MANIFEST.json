@@ -1,0 +1,11 @@
+{
+  "node": "sovereign-ad-serve",
+  "repo": "Constellation25/sovereign-ad-serve",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/sovereign-ad-serve_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 5,
+  "ts": "2026-12-16T12:58:17Z"
+}

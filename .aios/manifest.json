@@ -1,0 +1,19 @@
+{
+  "service": "sovereign-ad-serve",
+  "repo": "Constellation25/sovereign-ad-serve",
+  "license": "Apache-2.0",
+  "visibility": "public",
+  "fork_dependent": false,
+  "upstream_repo": null,
+  "original_developer": "Kre8tive Holdings",
+  "vertical_layer": "LAYER_3_PORTALS_CANVAS",
+  "schema_role": "End-user web portal, interactive canvas & sponsorship UI.",
+  "chained_entrypoint": "entrypoint_chain.sh",
+  "obsidian_webview": "https://github.io?node=sovereign-ad-serve&repo=Constellation25/sovereign-ad-serve",
+  "system_graph_webview": "https://github.io?node=sovereign-ad-serve&repo=Constellation25/sovereign-ad-serve",
+  "stack": {
+    "HTML": 1,
+    "JS": 1
+  },
+  "updated_at": "2026-12-16T12:58:17Z"
+}
